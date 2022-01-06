@@ -1,7 +1,7 @@
-# Welcome to Our Bank Management System wiki!
+ Welcome to Our Bank Management System wiki!
 
 
-## Contributor:
+Contributor:
 
 | __Name__ | __Email__ |
 |------|-------|
