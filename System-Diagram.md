@@ -1,1 +1,1 @@
-![Banking Management System drawio](https://user-images.githubusercontent.com/94394198/148412116-d79218cf-146a-4b7e-a447-082b60e597ad.png)
+![System Diagram drawio](https://user-images.githubusercontent.com/94394198/148414980-b40f35d4-403f-475b-9757-d3efd65f9b97.png)
